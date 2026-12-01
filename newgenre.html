@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Genre: Kiara Mecham</title>
+    
+    <link rel="icon" type="image/x-icon" href="website logo.jpg">
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<style>
+    body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(56, 41, 25);
+
+}
+
+h2, p {
+  margin: 10px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+  display: flex;
+  justify-content: left;
+  background-image: url(granite.jpg);
+}
+
+ul li a {
+  display: block;
+  color: white;
+  padding: 60px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+
+
+
+.header {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+  text-align: center;
+}
+
+
+a.dropbtn {
+  color: white;
+  padding: 60px 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-image: url(granite.jpg);
+  min-width: 200px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+.dropdown-content a {
+  display: block;
+  color: white;
+  padding: 60px 16px;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+   background-color: #111111;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: #111111;
+}
+
+
+
+
+
+
+.gallery {
+  display: flex;
+  flex-direction:row;
+  flex-wrap: wrap;
+  justify-content: center;
+ 
+
+}
+
+div.gallery {
+   
+    color: rgb(58, 5, 94);
+   
+   
+  text-align: center;
+  
+}
+
+p.boxes {
+   padding:10px;
+   font-size:12px;
+   background-color: white;
+   border: 8px solid goldenrod;
+}
+
+
+
+
+
+
+
+
+/* Style the Image Used to Trigger the Modal */
+.Photo1 {
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+  width:100%;
+  max-width:500px
+}
+
+.Photo1:hover {
+  border-radius: 5px;
+  cursor: grab;
+  
+  
+}
+
+.Photo1:active {
+  border-radius: 5px;
+  cursor: grabbing;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+
+</style>
+<body>
+    <ul>
+ <div class="header"> 
+<li ><img src="website logo.jpg" alt="cartoon website logo of cartoon me holding a book upright and upside down in purple and yellow" style="height:90px; width:auto;">
+
+</li>
+<li>Kiara Mecham</li>
+</div>
+
+  <li><a href="index.html">Home</a></li>
+  <li><a href="CV.html">CV</a></li>
+  <li><a href="contact.html">Contact</a></li>
+  <li><a href="about.html">About</a></li>
+    <div class="dropdown">
+    <li class="dropbtn"><a href="mediums.html">Artwork</a></li>
+    <div class="dropdown-content">
+    <a href="animation.html">Animation</a>
+    <a href="paintings.html">Paintings</a>
+    <a href="photos.html">Photos</a>
+  </div>
+</div>
+</ul>
+    
+
+<div>
+ 
+    <br>
+
+
+        
+    <div class="gallery" >
+
+
+        <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <video class="Photo1" controls>
+            <source src="New Genre_ShortReverie.mp4" type="video/mp4">
+        </video>
+
+        <br>
+        "Reminiscent Reverie: Short Version", Video Art, Timelapse, 2024
+    </p>
+    </div>
+
+    <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <video class="Photo1" controls>
+            <source src="New Genre_LongReverie.mp4" type="video/mp4">
+        </video>
+
+        <br>
+        "Reminiscent Reverie: Long Version", Video Art, Timelapse, 2024
+    </p>
+    </div>
+
+    <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <audio class="Photo1" controls>
+            <source src="New Genre_Languages.mp3" type="audio/mp3">
+        </audio>
+
+        <br>
+        "Al-Chin-Eng-Fr-Ger-Ital-K'ich-Port-Span-Turk-ench-ish-man-gues'e", Sound Art, Language Collage, 2025
+    </p>
+    </div>
+
+    <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <video class="Photo1" controls>
+            <source src="New Genre_Germaphobic.mp4" type="video/mp4">
+        </video>
+
+        <br>
+        "Germaphobic Conscience", Video Art, Greenscreen, 2025
+    </p>
+    </div>
+
+     <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <video class="Photo1" controls>
+            <source src="New Genre_Twins.mp4" type="video/mp4">
+        </video>
+
+        <br>
+        "Twins: Best Friends for Life", Performance Art, Timelapse/Spilt Screen, 2025
+    </p>
+    </div>
+
+    <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <img class="Photo1" src="New Genre_Camping1.jpg" alt="Installation with painted lamp shades that spin and glowing warm light. There is also a path of cardboard lined with rocks leading around a corner.">
+        
+        <br>
+        "Flickering Flames: View 1", Installation, 2025
+    </p>
+    </div>
+
+    <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <img class="Photo1" src="New Genre_Camping2.jpg" alt="Installation of cardboard path lined with rocks. There is a backpack, sleeping pad, keens, and hiking poles against the wall. A blanket leads into a room.">
+        
+        <br>
+        "Flickering Flames: View 2", Installation, 2025
+    </p>
+    </div>
+
+    <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <img class="Photo1" src="New Genre_Camping3.jpg" alt="Installation in a small room with a bed of blankets and light coming from spinable lampshades that have been painted.">
+        
+        <br>
+        "Flickering Flames: View 3", Installation, 2025
+    </p>
+    </div>
+
+    <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <img class="Photo1" src="New Genre_Dancesteps1.jpg" alt="Installation close up of medals and flower accessories.">
+        
+        <br>
+        "Floor Craft: So You Think You Can't Dance? [View 1]", Installation, 2025
+    </p>
+    </div>
+
+    <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <img class="Photo1" src="New Genre_Dancesteps2.jpg" alt="Overview of installation about dance and following in dance footsteps.">
+        
+        <br>
+        "Floor Craft: So You Think You Can't Dance? [View 2]", Installation, 2025
+    </p>
+    </div>
+
+    <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <img class="Photo1" src="New Genre_Dancesteps3.jpg" alt="Installation close up of orange paper path and dance shoes.">
+        
+        <br>
+        "Floor Craft: So You Think You Can't Dance? [View 3]", Installation, 2025
+    </p>
+    </div>
+
+    <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <img class="Photo1" src="New Genre_Dancesteps4.jpg" alt="Installation close up of yellow paper path and dance shoes.">
+        
+        <br>
+        "Floor Craft: So You Think You Can't Dance? [View 4]", Installation, 2025
+    </p>
+    </div>
+
+    <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <img class="Photo1" src="New Genre_Dancesteps5.jpg" alt="Installation close up of green paper path and dance shoes.">
+        
+        <br>
+        "Floor Craft: So You Think You Can't Dance? [View 5]", Installation, 2025
+    </p>
+    </div>
+
+    <div>
+    <p class="boxes">
+        <!-- Trigger the Modal -->
+        <img class="Photo1" src="New Genre_Dancesteps6.jpg" alt="Installation close up of dance related flipbooks on the floor.">
+        
+        <br>
+       "Floor Craft: So You Think You Can't Dance? [View 6]", Installation, 2025
+    </p>
+    </div>
+
+
+
+
+  </div>
+
+
+</div>
+        
+
+
+
+</body>
